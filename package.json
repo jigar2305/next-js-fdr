@@ -1,0 +1,10 @@
+{
+  "name": "location-finder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node app that logs request location on the server and shows a thank-you page.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
